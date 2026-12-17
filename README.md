@@ -21,4 +21,4 @@ I like building pipelines that turn messy sources into data people can trust.
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/asher-greatorex) · Portfolio (coming soon)
+[LinkedIn](https://www.linkedin.com/in/asher-greatorex) · [Portfolio](https://canabanana96.github.io)
