@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Asher Greatorex
 
-<!--
-**CanaBanana96/CanaBanana96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer in training. MS in Business Analytics & AI at **UT Dallas** (Dec 2027), with 5+ years of analytics and data work behind me: SQL and R pipelines, Power BI dataflows, and Salesforce implementations.
 
-Here are some ideas to get you started:
+I like building pipelines that turn messy sources into data people can trust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**10-K Analyst**](https://github.com/CanaBanana96/10-K-Analyst-Application) | Ingestion pipeline over 20 auto-industry 10-K filings, SEC XBRL data, LangGraph RAG and agent, FastAPI, Postgres, tests per stage |
+| [**Investment Guru**](https://github.com/CanaBanana96/Investment-Guru) | Hackathon app: portfolio dashboard and what-if rebalancing with live market data |
+
+### Toolbox
+
+**Languages:** Python · SQL · R · JavaScript
+**Data:** ETL / ELT · data modeling · Postgres · Qdrant · SEC XBRL
+**Apps and APIs:** FastAPI · Streamlit · React
+**BI:** Power BI · Excel
+**Practices:** pytest · Git · Agile
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/asher-greatorex) · Portfolio (coming soon)
