@@ -13,11 +13,11 @@ I like building pipelines that turn messy sources into data people can trust.
 
 ### Toolbox
 
-**Languages:** Python · SQL · R · JavaScript
-**Data:** ETL / ELT · data modeling · Postgres · Qdrant · SEC XBRL
-**Apps and APIs:** FastAPI · Streamlit · React
-**BI:** Power BI · Excel
-**Practices:** pytest · Git · Agile
+- **Languages:** Python · SQL · R · JavaScript
+- **Data:** ETL / ELT · data modeling · Postgres · Qdrant · SEC XBRL
+- **Apps and APIs:** FastAPI · Streamlit · React
+- **BI:** Power BI · Excel
+- **Practices:** pytest · Git · Agile
 
 ### Find me
 
