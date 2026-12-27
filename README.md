@@ -15,8 +15,8 @@ Data engineering student at **UT Dallas** (MS Business Analytics & AI, Dec 2027)
 ### Toolbox
 
 - **Languages:** Python · SQL · R · TypeScript
-- **Data engineering:** ETL / ELT · dbt · Airflow · Terraform · incremental loads · star schemas · data quality · Hadoop (HDFS, Hive, Pig, Impala)
-- **Databases:** PostgreSQL · MySQL · MongoDB · BigQuery · DuckDB · Qdrant
+- **Data engineering:** ETL / ELT · incremental loads · star schemas · data quality · Hadoop (HDFS, Hive, Pig, Impala)
+- **Databases:** PostgreSQL · MySQL · MongoDB · Qdrant
 - **Apps and APIs:** FastAPI · React · Streamlit
 - **Practices:** pytest · Git · GitHub Actions
 
