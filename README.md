@@ -9,14 +9,14 @@ Data engineering student at **UT Dallas** (MS Business Analytics & AI, Dec 2027)
 | Project | What it shows |
 |---|---|
 | [**Ponte**](https://github.com/CanaBanana96/Ponte) | MySQL + MongoDB + CSV into a PostgreSQL star schema with incremental, all-or-nothing loads, quarantine for bad records, source-to-warehouse reconciliation, 30 of 30 tests |
-| **Auto Financials Pipeline** (repo coming soon) | SEC XBRL data for 10 auto companies: Python extract and load, dbt models and tests, Airflow DAG, Terraform for BigQuery, DuckDB in CI |
+| [**Auto Financials Pipeline**](https://github.com/CanaBanana96/auto-financials-pipeline) | SEC XBRL data for 10 auto companies: idempotent Python extract and load into DuckDB, dbt models and tests, Airflow 3 DAG run end to end on real data, Terraform config for BigQuery (validated) |
 | [**10-K Analyst**](https://github.com/CanaBanana96/10-K-Analyst-Application) | Idempotent ingestion of 20 SEC 10-K filings into Qdrant, SEC XBRL figures, LangGraph agent, FastAPI, tests per build stage |
 
 ### Toolbox
 
 - **Languages:** Python · SQL · R · TypeScript
-- **Data engineering:** ETL / ELT · incremental loads · star schemas · data quality · Hadoop (HDFS, Hive, Pig, Impala)
-- **Databases:** PostgreSQL · MySQL · MongoDB · Qdrant
+- **Data engineering:** ETL / ELT · Airflow · dbt · incremental loads · star schemas · data quality · Hadoop (HDFS, Hive, Pig, Impala)
+- **Databases:** PostgreSQL · MySQL · MongoDB · DuckDB · Qdrant
 - **Apps and APIs:** FastAPI · React · Streamlit
 - **Practices:** pytest · Git · GitHub Actions
 
